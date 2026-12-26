@@ -1,0 +1,26 @@
+schema_version: "0.4"
+title: "A Linear Bound on the Manickam–Miklós–Singhi Conjecture"
+description: >
+  Lean 4 formalization by Gemini Neon of the linear bound for the Manickam–Miklós–Singhi
+  conjecture (ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy
+  from google-deepmind/formal-conjectures), proving the conjecture for all n >= 200 * k
+  via elementary quartic SOS moments, Cantelli's inequality, Johnson down–up L2 contraction,
+  and one-layer double counting.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean"
+  theorem: "ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy"
+references:
+  - "N. Manickam and D. Miklós, On the number of nonnegative partial sums of a nonnegative sum, Colloq. Math. Soc. János Bolyai 52 (1988), 385–392."
+  - "N. Manickam and N. M. Singhi, First distribution invariants and EKR theorems, J. Combin. Theory Ser. A 48 (1988), 91–103."
+  - "A. Pokrovskiy, A linear bound on the Manickam–Miklós–Singhi conjecture, J. Combin. Theory Ser. A 133 (2015), 280–306 (arXiv:1308.2176)."
+  - "S. Petkov, The Manickam–Miklós–Singhi conjecture for all n >= 10k via quartic SOS moments, Johnson down–up contraction, and three-layer Abel double-counting (2026)."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"

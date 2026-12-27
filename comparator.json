@@ -4,5 +4,10 @@
   "theorem_names": [
     "ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }
